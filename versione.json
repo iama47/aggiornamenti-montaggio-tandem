@@ -1,11 +1,11 @@
 {
-  "versione": "0.5.11",
+  "versione": "0.11.2",
   "novita": [
-    "Nel profilo le scritte del titolo si leggono: grandi, solo loro",
-    "Icona nuova: il play è anche una manica a vento",
-    "Profilo più ordinato: Titolo, Video, Schede e Copia",
-    "Copia di quello che consegni anche su questo dispositivo"
+    "A new jump always gets a new link",
+    "Link previews play with sound",
+    "Watermark name updates at every SAVE"
   ],
-  "aggiornamento": "https://raw.githubusercontent.com/iama47/aggiornamenti-montaggio-tandem/main/ExitCut-Aggiornamento-0.5.11.exe",
-  "sha256": "0dfb5ca87a2661a74d5a7804688d2f844447c3c2285b1e804f52d760ca23c6de"
+  "aggiornamento": "https://raw.githubusercontent.com/iama47/aggiornamenti-montaggio-tandem/main/ExitCut-Aggiornamento-0.11.2.exe",
+  "sha256": "249774f3abf2b794fc8fdbd2eed80ebdc7dfca30cd3e97484dcd1022d0e33629",
+  "scarica": "https://exitcut.com/"
 }
